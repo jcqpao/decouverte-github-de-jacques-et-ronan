@@ -10,4 +10,4 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 
 
 
-jacques tu est mignon
+jacques tu es mignon
