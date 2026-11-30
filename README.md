@@ -1,4 +1,4 @@
-# Mon-premier-d-p-t-GitHub
+emma est une connasse
 # Ceci est un dépôt pour tester Git/Github 
 Je découvre au passage le format `Markdown` qui est souvent utilisé pour rédiger un Readme. 
 Ce format n’est **pas une obligation**, mais il offre les **avantages** suivants : - *Open-source et gratuit*- *Simple à écrire* : quelques caractères suffisent pour mettre en forme le texte.-
