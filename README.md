@@ -1,3 +1,4 @@
+emma est une connasse 
 # Mon-premier-d-p-t-GitHub. Super cool !
 # Ceci est un dépôt pour tester Git/Github 
 Je découvre au passage le format `Markdown` qui est souvent utilisé pour rédiger un Readme. 
